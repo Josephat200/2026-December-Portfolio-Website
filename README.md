@@ -20,4 +20,12 @@ Open `index.html` directly or run the local static preview server:
 npm start
 ```
 
-Then visit `http://127.0.0.1:3456/`.
+## Deploy to Netlify
+
+This repository includes a pre-configured `netlify.toml` for zero-build static deployment:
+
+- **Publish directory**: `.` (root)
+- **Build command**: *(leave empty)*
+- **Includes**: clean route redirects (`/projects`, `/experience`, `/contact`), custom `404.html`, security headers, and static asset caching.
+
+Connect `https://github.com/Josephat200/2026-December-Portfolio-Website` in Netlify and deploy directly from branch `main`.
