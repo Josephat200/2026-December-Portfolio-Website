@@ -1,0 +1,11 @@
+{
+  "name": "josphat-omondi-portfolio",
+  "version": "1.0.0",
+  "description": "Personal engineering portfolio for Josphat Omondi — Software Engineering, AI & Machine Learning, and LLM Evaluation.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Josphat Omondi <omondijosephat431@gmail.com>",
+  "license": "MIT"
+}

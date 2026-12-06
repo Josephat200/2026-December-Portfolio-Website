@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Josphat Omondi</title>
+  <meta name="description" content="Contact Josphat Omondi for software engineering roles, full-stack projects, machine learning prototypes, or generative AI & LLM evaluation work.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('josphat_portfolio_theme');
+      var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html">
+        <span class="brand-monogram" aria-hidden="true">JO</span>
+        <span class="brand-meta">
+          <span class="brand-name">Josphat Omondi</span>
+          <span class="brand-role">Software Engineering · AI/ML</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Overview</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link" href="experience.html">Experience &amp; CV</a>
+        <a class="nav-link" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
+          <span data-theme-label>Dark mode</span>
+        </button>
+        <a class="btn btn--primary btn--sm header-cta" href="contact.html">Get in touch</a>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+      <ul class="mobile-nav-list">
+        <li><a class="nav-link" href="index.html">Overview</a></li>
+        <li><a class="nav-link" href="projects.html">Projects</a></li>
+        <li><a class="nav-link" href="experience.html">Experience &amp; CV</a></li>
+        <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section--flush-top">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <span class="eyebrow">Direct Channels &amp; Inquiry</span>
+            <h1 class="h1-display" style="margin-top: 0.45rem; font-size: clamp(2rem, 3.8vw, 2.85rem);">Get in touch</h1>
+            <p class="lead" style="margin-top: 0.85rem;">
+              Reach out for software engineering roles, full-stack web builds, machine learning workflows, or generative AI &amp; LLM evaluation engagements.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-grid" style="align-items: start;">
+          <!-- Contact Form -->
+          <div class="experience-panel">
+            <div class="eyebrow" style="margin-bottom: 0.5rem;">Project or Role Inquiry</div>
+            <h2 class="h2-section" style="font-size: 1.55rem; margin-bottom: 1.25rem;">Send a structured message</h2>
+
+            <div class="form-banner" hidden data-form-status role="status" aria-live="polite"></div>
+
+            <form class="form-grid" data-contact-form novalidate>
+              <div class="form-field">
+                <label class="form-label" for="contact-name">Full name</label>
+                <input id="contact-name" name="name" type="text" class="form-input" autocomplete="name" required aria-describedby="error-name">
+                <span id="error-name" class="field-error" data-error-for="name"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-email">Email address</label>
+                <input id="contact-email" name="email" type="email" class="form-input" autocomplete="email" required aria-describedby="error-email">
+                <span id="error-email" class="field-error" data-error-for="email"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-org">Organization <span>(optional)</span></label>
+                <input id="contact-org" name="organization" type="text" class="form-input" autocomplete="organization" aria-describedby="error-organization">
+                <span id="error-organization" class="field-error" data-error-for="organization"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-type">Inquiry topic</label>
+                <select id="contact-type" name="inquiryType" class="form-select" required aria-describedby="error-inquiryType">
+                  <option value="">Select a topic...</option>
+                  <option value="Software Engineering Role">Software Engineering Role</option>
+                  <option value="AI / LLM Evaluation">AI / LLM Evaluation</option>
+                  <option value="Full-Stack Project">Full-Stack Project</option>
+                  <option value="Technical Collaboration">Technical Collaboration</option>
+                </select>
+                <span id="error-inquiryType" class="field-error" data-error-for="inquiryType"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <div style="display: flex; justify-content: space-between; align-items: baseline;">
+                  <label class="form-label" for="contact-message">Message</label>
+                  <span class="font-mono" style="font-size: 0.74rem; color: var(--ink-muted);" data-message-count>0 / 2000</span>
+                </div>
+                <textarea id="contact-message" name="message" class="form-textarea" placeholder="Share role details, project scope, timeline, or evaluation requirements..." required aria-describedby="error-message"></textarea>
+                <span id="error-message" class="field-error" data-error-for="message"></span>
+              </div>
+
+              <div class="form-field form-field--full" style="display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+                <span style="font-size: 0.82rem; color: var(--ink-muted);">Validated client-side and sent directly via email — no database or server storage.</span>
+                <button type="submit" class="btn btn--primary" data-submit-btn>Prepare email inquiry</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Direct Contact Dossier -->
+          <aside class="dossier-card" aria-label="Direct contact information">
+            <div class="dossier-header">
+              <span class="eyebrow">Direct Details</span>
+              <span class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                Available
+              </span>
+            </div>
+            <dl class="dossier-list">
+              <div class="dossier-row">
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:omondijosephat431@gmail.com" style="word-break: break-word;">omondijosephat431@gmail.com</a>
+                  <div style="margin-top: 0.5rem;">
+                    <button type="button" class="copy-chip" data-copy-text="omondijosephat431@gmail.com">
+                      <span>Copy email</span>
+                      <span data-copy-feedback style="color: var(--accent-primary);">Copy</span>
+                    </button>
+                  </div>
+                </dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Telephone</dt>
+                <dd>
+                  <a href="tel:+254786469801" class="font-mono" style="text-decoration: none;">0786469801</a>
+                  <div style="margin-top: 0.5rem;">
+                    <button type="button" class="copy-chip" data-copy-text="0786469801">
+                      <span>Copy phone</span>
+                      <span data-copy-feedback style="color: var(--accent-primary);">Copy</span>
+                    </button>
+                  </div>
+                </dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Institution</dt>
+                <dd>Kirinyaga University<br><span style="font-weight: 400; color: var(--ink-secondary); font-size: 0.85rem;">B.Sc. Software Engineering</span></dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Engagement</dt>
+                <dd style="font-weight: 400; color: var(--ink-secondary);">Software Engineering, Full-Stack Web Systems, Data &amp; ML Prototyping, AI Training / LLM Evaluation</dd>
+              </div>
+            </dl>
+            <div class="dossier-footer">
+              <span>Need a formal CV copy?</span>
+              <a class="inline-link" href="experience.html">Open CV view →</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div style="font-weight: 600;">Josphat Omondi</div>
+        <div class="font-mono" style="font-size: 0.78rem; color: var(--ink-muted); margin-top: 0.2rem;">
+          Software Engineering · AI/ML · LLM Evaluation · © <span data-current-year>2026</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience &amp; CV</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:omondijosephat431@gmail.com">omondijosephat431@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

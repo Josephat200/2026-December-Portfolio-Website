@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Josphat Omondi</title>
+  <meta name="description" content="Selected software engineering, machine learning, and full-stack web projects by Josphat Omondi.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('josphat_portfolio_theme');
+      var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html">
+        <span class="brand-monogram" aria-hidden="true">JO</span>
+        <span class="brand-meta">
+          <span class="brand-name">Josphat Omondi</span>
+          <span class="brand-role">Software Engineering · AI/ML</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Overview</a>
+        <a class="nav-link" href="projects.html" aria-current="page">Projects</a>
+        <a class="nav-link" href="experience.html">Experience &amp; CV</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
+          <span data-theme-label>Dark mode</span>
+        </button>
+        <a class="btn btn--primary btn--sm header-cta" href="contact.html">Get in touch</a>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+      <ul class="mobile-nav-list">
+        <li><a class="nav-link" href="index.html">Overview</a></li>
+        <li><a class="nav-link" href="projects.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-link" href="experience.html">Experience &amp; CV</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section--flush-top">
+      <div class="container">
+        <div class="section-head" style="margin-bottom: 1.75rem;">
+          <div class="section-head__copy">
+            <span class="eyebrow">Engineering Archive</span>
+            <h1 class="h1-display" style="margin-top: 0.45rem; font-size: clamp(2rem, 3.8vw, 2.8rem);">Selected Projects</h1>
+            <p class="lead" style="margin-top: 0.85rem;">
+              Full-stack web applications, geospatial clustering models, and supervised ML platforms built and led across academic, hackathon, and client engagements.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="tab-group" role="group" aria-label="Filter projects by discipline">
+            <button type="button" class="tab-btn" data-project-filter="all" aria-pressed="true">All (5)</button>
+            <button type="button" class="tab-btn" data-project-filter="full-stack" aria-pressed="false">Full-Stack (1)</button>
+            <button type="button" class="tab-btn" data-project-filter="ml" aria-pressed="false">AI &amp; ML (2)</button>
+            <button type="button" class="tab-btn" data-project-filter="web" aria-pressed="false">Web Platforms (2)</button>
+          </div>
+
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <label for="project-search" class="sr-only">Search projects by title, role, or technology</label>
+            <input id="project-search" type="search" class="form-input" placeholder="Filter by tech, role, or title..." data-project-search>
+          </div>
+        </div>
+
+        <div class="font-mono" style="font-size: 0.78rem; color: var(--ink-muted); margin-bottom: 1.25rem;" data-project-count aria-live="polite">
+          Showing 5 of 5 projects
+        </div>
+
+        <div class="project-featured-grid" data-projects-grid>
+          <!-- Populated dynamically by js/projects.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div style="font-weight: 600;">Josphat Omondi</div>
+        <div class="font-mono" style="font-size: 0.78rem; color: var(--ink-muted); margin-top: 0.2rem;">
+          Software Engineering · AI/ML · LLM Evaluation · © <span data-current-year>2026</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience &amp; CV</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:omondijosephat431@gmail.com">omondijosephat431@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Drawer -->
+  <div class="modal-backdrop" hidden data-project-drawer role="dialog" aria-modal="true" aria-labelledby="drawer-project-title">
+    <div class="modal-drawer">
+      <div class="modal-drawer__head">
+        <div>
+          <span class="eyebrow" data-drawer-eyebrow>Project Details</span>
+          <h2 id="drawer-project-title" class="h2-section" style="margin-top: 0.3rem; font-size: 1.55rem;" data-drawer-title>Project Title</h2>
+        </div>
+        <button type="button" class="icon-btn" data-drawer-close aria-label="Close project details">Close ✕</button>
+      </div>
+      <div class="modal-drawer__body" data-drawer-body></div>
+    </div>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/projects.js" defer></script>
+</body>
+</html>
